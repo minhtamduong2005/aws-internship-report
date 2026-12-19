@@ -8,21 +8,21 @@ pre: " <b> 1.7. </b> "
 
 ### Mục tiêu tuần 7:
 
-* Giám sát tài nguyên AWS bằng Amazon CloudWatch Metrics, Logs, Dashboard và Alarm.
-* Tự động hóa phản hồi theo sự kiện với Amazon EventBridge.
-* Định nghĩa và khởi tạo hạ tầng AWS bằng mã (IaC) với AWS CloudFormation.
+* Triển khai và quản trị cơ sở dữ liệu quan hệ với Amazon RDS (Multi-AZ, Read Replica, Backup tự động).
+* Hiểu cách thiết kế dữ liệu NoSQL trên Amazon DynamoDB (Partition Key, Sort Key, GSI/LSI).
+* Tăng tốc độ đọc dữ liệu bằng bộ nhớ đệm Amazon ElastiCache (Redis).
 
 ### Các công việc cần triển khai trong tuần này:
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | ---- | --------- | ------------ | --------------- | -------------- |
-| 1 | - Tìm hiểu Amazon CloudWatch Metrics, Custom Metrics và Dashboard <br> - **Thực hành:** Tạo CloudWatch Alarm gửi thông báo qua SNS email khi vượt ngưỡng | 09/11/2026 | 09/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Tìm hiểu CloudWatch Logs & CloudWatch Agent trên EC2 <br> - **Thực hành:** Cài CloudWatch Agent để đẩy log ứng dụng và chỉ số RAM lên CloudWatch | 10/11/2026 | 10/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Tìm hiểu Amazon EventBridge (Rule, Schedule, Event Bus) <br> - **Thực hành:** Tạo rule EventBridge bắt sự kiện thay đổi trạng thái EC2 | 11/11/2026 | 11/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Tìm hiểu khái niệm Infrastructure as Code (IaC) & cú pháp YAML của AWS CloudFormation <br> - **Thực hành:** Viết template CloudFormation dựng VPC và EC2 instance | 12/11/2026 | 12/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Tìm hiểu CloudFormation Stack, Drift Detection và Stack Set <br> - Tham khảo tổng quan AWS CDK / Terraform cho quy trình IaC hiện đại | 13/11/2026 | 13/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Tìm hiểu Amazon RDS, DB Subnet Group và Parameter Group <br> - **Thực hành:** Khởi tạo RDS MySQL/PostgreSQL trong Private Subnet và kết nối từ EC2 | 09/11/2026 | 09/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Tìm hiểu RDS Multi-AZ (sẵn sàng cao) và Read Replica (mở rộng đọc) & Snapshot <br> - **Thực hành:** Kiểm thử chuyển đổi dự phòng Multi-AZ và tạo Read Replica | 10/11/2026 | 10/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Tìm hiểu kiến trúc Amazon Aurora & Aurora Serverless <br> - Ôn tập phương án di chuyển cơ sở dữ liệu với AWS DMS | 11/11/2026 | 11/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Tìm hiểu Amazon DynamoDB: Table, Item, Partition/Sort Key, RCU/WCU, GSI <br> - **Thực hành:** Tạo bảng DynamoDB và thao tác CRUD qua AWS CLI / SDK | 12/11/2026 | 12/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu Amazon ElastiCache (Redis) cho caching & lưu session <br> - Tổng kết tiêu chí chọn CSDL phù hợp (RDS vs DynamoDB vs ElastiCache) | 13/11/2026 | 13/11/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 7:
 
-* Xây dựng được Dashboard và Alarm trên CloudWatch để giám sát CPU, RAM và log theo thời gian thực.
-* Tự động hóa cảnh báo vận hành bằng EventBridge và SNS.
-* Khởi tạo và xóa bỏ môi trường AWS đồng bộ, sạch sẽ thông qua CloudFormation template.
+* Triển khai an toàn Amazon RDS trong Private Subnet kèm sao lưu tự động.
+* Phân biệt rõ mục đích của Multi-AZ (chịu lỗi) và Read Replica (tăng tải đọc).
+* Thiết kế và truy vấn bảng NoSQL trên DynamoDB với khóa chính và Global Secondary Index.

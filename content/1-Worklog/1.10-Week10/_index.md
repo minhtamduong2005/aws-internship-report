@@ -8,21 +8,21 @@ pre: " <b> 1.10. </b> "
 
 ### Week 10 Objectives:
 
-* Explore AWS managed AI services (Rekognition, Comprehend, Textract, Translate, Polly).
-* Understand Amazon Bedrock foundation models, prompt engineering, and Knowledge Bases (RAG).
-* Integrate generative AI capabilities into an AWS serverless application.
+* Containerize web applications using Docker and store images in Amazon ECR.
+* Deploy and scale containerized workloads without managing servers using Amazon ECS on AWS Fargate.
+* Automate build and deployment workflows with AWS CodeBuild / CodePipeline and GitHub Actions.
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 1 | - Learn AWS AI/ML stack overview: AI Services, Amazon SageMaker, Amazon Bedrock <br> - **Practice:** Test Amazon Rekognition & Textract via AWS Console / SDK | 11/30/2026 | 11/30/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Learn Amazon Bedrock: Foundation Models (Claude, Titan, Llama), Model Access, Playground <br> - **Practice:** Invoke Bedrock models from AWS Lambda using boto3 | 12/01/2026 | 12/01/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn Retrieval-Augmented Generation (RAG) & Amazon Bedrock Knowledge Bases <br> - **Practice:** Index sample documents in S3 with Bedrock Knowledge Bases | 12/02/2026 | 12/02/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn Amazon Bedrock Agents & Guardrails for safe AI responses <br> - Explore Amazon Q Developer for coding productivity | 12/03/2026 | 12/03/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Brainstorm and finalize the topic & architecture for the Capstone Workshop project <br> - Draft the project Proposal | 12/04/2026 | 12/04/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Learn Docker fundamentals (Dockerfile, Images, Containers, Multi-stage builds) <br> - **Practice:** Containerize a sample web app and test it locally | 11/30/2026 | 11/30/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Learn Amazon ECR (Elastic Container Registry) <br> - **Practice:** Create an ECR repository, authenticate via AWS CLI, and push Docker image | 12/01/2026 | 12/01/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Learn Amazon ECS (Clusters, Task Definitions, Services) & AWS Fargate <br> - **Practice:** Deploy the containerized app on ECS Fargate behind an ALB | 12/02/2026 | 12/02/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Learn CI/CD concepts with AWS CodeBuild, CodeDeploy, and CodePipeline <br> - **Practice:** Set up an automated build pipeline from GitHub to ECR/ECS | 12/03/2026 | 12/03/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Learn GitHub Actions for static sites & container deployments <br> - Overview of Amazon EKS (Kubernetes on AWS) | 12/04/2026 | 12/04/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 10 Achievements:
 
-* Integrated AWS AI services and Amazon Bedrock APIs into Lambda functions.
-* Understood how RAG and Bedrock Knowledge Bases ground LLM responses with private documents.
-* Finalized the architecture and scope for the final internship Workshop project.
+* Built optimized Docker images and pushed them to Amazon ECR.
+* Deployed a containerized application on Amazon ECS Fargate with zero EC2 server management.
+* Automated build-test-deploy workflows using CI/CD pipelines.

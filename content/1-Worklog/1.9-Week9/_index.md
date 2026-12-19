@@ -8,21 +8,21 @@ pre: " <b> 1.9. </b> "
 
 ### Week 9 Objectives:
 
-* Containerize web applications using Docker and store images in Amazon ECR.
-* Deploy and scale containerized workloads without managing servers using Amazon ECS on AWS Fargate.
-* Automate build and deployment workflows with AWS CodeBuild / CodePipeline and GitHub Actions.
+* Build event-driven compute functions with AWS Lambda.
+* Expose serverless backends as REST/HTTP APIs using Amazon API Gateway.
+* Decouple microservices reliably using Amazon SQS, SNS, and Step Functions.
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 1 | - Learn Docker fundamentals (Dockerfile, Images, Containers, Multi-stage builds) <br> - **Practice:** Containerize a sample web app and test it locally | 11/23/2026 | 11/23/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Learn Amazon ECR (Elastic Container Registry) <br> - **Practice:** Create an ECR repository, authenticate via AWS CLI, and push Docker image | 11/24/2026 | 11/24/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn Amazon ECS (Clusters, Task Definitions, Services) & AWS Fargate <br> - **Practice:** Deploy the containerized app on ECS Fargate behind an ALB | 11/25/2026 | 11/25/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn CI/CD concepts with AWS CodeBuild, CodeDeploy, and CodePipeline <br> - **Practice:** Set up an automated build pipeline from GitHub to ECR/ECS | 11/26/2026 | 11/26/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Learn GitHub Actions for static sites & container deployments <br> - Overview of Amazon EKS (Kubernetes on AWS) | 11/27/2026 | 11/27/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Learn Serverless concepts & AWS Lambda (Execution Role, Triggers, Cold Start, Layers) <br> - **Practice:** Write a Python/Node.js Lambda function triggered by S3 upload events | 11/23/2026 | 11/23/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Learn Amazon API Gateway (REST API vs HTTP API, CORS, Authorizers) <br> - **Practice:** Build a CRUD serverless API connecting API Gateway, Lambda, and DynamoDB | 11/24/2026 | 11/24/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Learn Amazon SQS (Standard vs FIFO, Dead-Letter Queue) & Amazon SNS (Pub/Sub) <br> - **Practice:** Implement the fan-out pattern (SNS -> SQS -> Lambda) | 11/25/2026 | 11/25/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Learn AWS Step Functions for workflow orchestration <br> - **Practice:** Design a simple state machine chaining multiple Lambda functions | 11/26/2026 | 11/26/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Learn Amazon Cognito for user authentication in serverless apps <br> - Test and debug serverless logs via CloudWatch | 11/27/2026 | 11/27/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 9 Achievements:
 
-* Built optimized Docker images and pushed them to Amazon ECR.
-* Deployed a containerized application on Amazon ECS Fargate with zero EC2 server management.
-* Automated build-test-deploy workflows using CI/CD pipelines.
+* Built a fully functional serverless CRUD API using API Gateway, AWS Lambda, and DynamoDB.
+* Implemented asynchronous decoupling with SQS, SNS, and Dead-Letter Queues.
+* Orchestrated multi-step serverless workflows using AWS Step Functions.

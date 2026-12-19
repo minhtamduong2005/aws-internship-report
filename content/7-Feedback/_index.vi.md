@@ -9,41 +9,41 @@ pre: " <b> 7. </b> "
 ### Đánh giá chung
 
 **1. Môi trường làm việc**  
-Môi trường tại First Cloud AI Journey khá cởi mở, thân thiện và thiên về thực hành. Cả mentor lẫn các bạn thực tập sinh đều sẵn sàng trao đổi khi có người gặp vướng mắc lúc làm lab hoặc cấu hình hệ thống. Lộ trình theo từng tuần rõ ràng cũng giúp mình dễ theo dõi tiến độ của bản thân.
+Môi trường làm việc rất nghiêm túc và kỷ luật, tạo ra nguồn cảm hứng học tập mãnh liệt, giúp mình có thể tập trung học tập và làm việc hàng giờ liền.
 
 **2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn nhiệt tình và giải thích kỹ khi mình hỏi, nhưng vẫn khuyến khích mình tự kiểm tra log và tìm nguyên nhân trước thay vì chỉ đưa sẵn đáp án. Team admin cũng hỗ trợ chu đáo về lịch trình, thông tin và các thủ tục trong suốt kỳ thực tập.
+Các mentor và admin hỗ trợ rất tốt, thân thiện và luôn giúp đỡ mọi người rất nhanh. Thông tin mới cũng được cập nhật cho mọi người rất kịp thời và rõ ràng.
 
 **3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Là sinh viên ngành Công nghệ thông tin, các nội dung trong chương trình như mạng máy tính, Linux, cơ sở dữ liệu, container và kiến trúc cloud liên kết khá sát với môn học ở trường, giúp mình thấy rõ cách kiến thức lý thuyết được áp dụng trong thực tế.
+Công việc tuy khá khác với chuyên ngành mà mình mong muốn, nhưng vẫn bổ sung cho mình thêm nhiều khía cạnh liên quan. Mình đánh giá rất cao những kiến thức đã được học.
 
 **4. Cơ hội học hỏi & phát triển kỹ năng**  
-Bên cạnh kỹ năng kỹ thuật trên AWS, kỳ thực tập giúp mình rèn thói quen ghi chép worklog đều đặn, trình bày tài liệu kỹ thuật bằng Markdown/Hugo và làm việc với Git. Đây đều là những kỹ năng thiết thực cho công việc sau này.
+Trước hết, mình nâng cấp được các kỹ năng mềm như giao tiếp và làm việc nhóm. Sau đó là học thêm nhiều kiến thức về Git, DevOps, CloudOps, đặc biệt là qua các buổi events.
 
 **5. Văn hóa & tinh thần đồng đội**  
-Mọi người tôn trọng nhau và giữ tinh thần hỗ trợ lẫn nhau rất tốt. Khi có bạn gặp lỗi (như phân quyền IAM hay cấu hình mạng VPC), các thành viên khác thường chia sẻ lại cách mình đã xử lý, tạo cảm giác học tập thoải mái.
+Rất tốt, vì đây là môi trường chuyên nghiệp.
 
 **6. Chính sách / phúc lợi cho thực tập sinh**  
-Thời gian linh hoạt và việc được tiếp cận hệ thống tài liệu hướng dẫn bài bản, các buổi workshop và sự kiện cộng đồng là điểm cộng lớn cho sinh viên đang vừa học vừa thực tập.
+Rất tốt. Chính sách rất rõ ràng, hướng dẫn dễ làm theo, và được tự do về thời gian lên văn phòng. Về quyền lợi thì rất tốt vì được tham gia các buổi events mở mang kiến thức và có thêm kinh nghiệm thực tế ngoài môi trường đại học.
 
 ---
 
 ### Một số câu hỏi khác
 
 - **Điều bạn hài lòng nhất trong thời gian thực tập?**  
-  Được tự tay dựng và triển khai hoàn chỉnh một hệ thống trên AWS thay vì chỉ đọc lý thuyết suông.
+  Được tiếp xúc với môi trường làm việc thực tế.
 
 - **Điều bạn nghĩ chương trình cần cải thiện cho các thực tập sinh sau?**  
-  Một vài tuần giữa kỳ có khối lượng dịch vụ khá nhiều; nếu có thêm một buổi tổng kết ngắn hoặc chia sẻ các lỗi hay gặp cuối tuần đó thì người mới sẽ dễ nắm bắt hơn.
+  Có thể bổ sung thêm một số trang thiết bị vật chất, ví dụ nơi lấy nước lọc để uống thoải mái.
 
 - **Nếu giới thiệu cho bạn bè, bạn có khuyên họ tham gia không? Vì sao?**  
-  Có, đặc biệt với những bạn muốn có lộ trình học và thực hành AWS bài bản, sẵn sàng chủ động tự tìm hiểu qua các bài lab.
+  Mình có nhắc đến chương trình với bạn bè nhưng không rủ, vì mình nghĩ việc tham gia cần có sự cho phép của các trường đại học khi liên hệ với doanh nghiệp.
 
 ---
 
 ### Đề xuất & mong muốn
 
 - **Đề xuất để cải thiện trải nghiệm thực tập:**  
-  Có thể chia sẻ sớm một danh sách kiểm tra các lỗi phổ biến (về VPC, IAM hoặc cảnh báo chi phí Free Tier) ngay từ đầu chương trình để các bạn mới đỡ mất thời gian dò lỗi cơ bản.
+  Giảm số lượng admin quan sát các thành viên.
 - **Bạn có muốn tiếp tục đồng hành cùng cộng đồng trong tương lai?**  
-  Có, mình mong muốn tiếp tục tham gia các buổi chia sẻ của AWS Study Group để cập nhật thêm kiến thức về Cloud và AI sau khi kết thúc kỳ thực tập.
+  Tất nhiên là có, vì mình nhận được nhiều kiến thức bổ ích.

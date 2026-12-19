@@ -1,65 +1,86 @@
 ---
 title: "Event 2"
-date: 2026-12-05
+date: 2026-12-12
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Bài Thu Hoạch Sự Kiện: "AWS re:Invent Watch and Build Party 2026"
+# Bài Thu Hoạch Sự Kiện: "FCAJ x FPTU: Cloud Mastery"
 
 ### 1. Thông tin chung
 
-* **Tên sự kiện:** AWS re:Invent Watch and Build Party
-* **Đơn vị tổ chức:** AWS Study Group (TP. Hồ Chí Minh)
-* **Hình thức:** Offline (tổ chức trực tiếp theo nhóm, quét mã QR nhận đề bài, thực hành mini hackathon và trao quà tại sự kiện)
-* **Ngày & Thời gian:** 05/12/2026 | 09:00 – 12:00
+* **Tên sự kiện:** FCAJ x FPTU: Cloud Mastery (Workshop *Cloud Enterprise in Action / Cloud Mastery*)
+* **Đơn vị phối hợp tổ chức:** Chương trình First Cloud AI Journey (FCJ / FCAJ) và Trường Đại học FPT (FPTU)
+* **Hình thức:** Offline (tổ chức trực tiếp tại hội trường với các hoạt động tương tác, quét mã QR làm quiz và trao quà trực tiếp)
+* **Ngày & Thời gian:** 12/12/2026 | 09:00 – 12:00
 * **Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
-* **Vai trò trong sự kiện:** Người tham dự / Thành viên nhóm thi
+* **Vai trò trong sự kiện:** Người tham dự
 
 ---
 
 ### 2. Mục đích của sự kiện
 
-* Giới thiệu nhanh về công cụ **Kiro** (và Kiro CLI) cùng các cập nhật mới tại AWS re:Invent để người tham gia nắm bắt và áp dụng ngay trong buổi sự kiện.
-* Phổ biến tư duy phát triển phần mềm mới với AI (**AI-DLC** – AI-Driven Development Lifecycle) nhằm rút ngắn thời gian và công sức xây dựng sản phẩm so với quy trình truyền thống.
-* Tổ chức mini hackathon thực chiến trong giới hạn tài nguyên (**50 credit miễn phí** khi đăng nhập bằng Google) để rèn luyện chiến thuật chọn model và tối ưu chi phí khi xây dựng ứng dụng hoàn chỉnh (frontend, backend, API đơn giản triển khai trên tài khoản AWS Free Tier).
-* Khuyến khích làm việc nhóm (tối thiểu 2 người/nhóm) để tạo ra sản phẩm có giá trị thực tế, đóng gói thành artifact trên **GitHub** và chia sẻ lên **LinkedIn** hoặc **AWS Builder Center**.
+* Bổ sung kiến thức và kỹ năng thực tế về vận hành hệ thống đám mây (**CloudOps**) và kiến trúc doanh nghiệp trên AWS (ở cấp độ 300+ đến 400) cho sinh viên Đại học FPT đang tham gia thực tập (OJT) hoặc học tập về AWS.
+* Giúp sinh viên nhận diện khoảng cách giữa việc làm đồ án/lab nhỏ trên trường và môi trường doanh nghiệp thực tế (bài toán nhiều nhóm phát triển, tuân thủ quy định ngân hàng, tự động hóa và thiết kế hệ thống chịu lỗi).
+* Trang bị tư duy (mindset) và các từ khóa nền tảng về triển khai an toàn, tự động hóa vận hành, kết nối mạng đa tài khoản (multi-account) và tính sẵn sàng cao (High Availability) để sinh viên tự đào sâu khi đi làm.
+* Tạo không khí giao lưu, củng cố kiến thức thông qua các câu hỏi trắc nghiệm nhanh và trò chơi đánh boss tương tác cuối buổi.
 
 ---
 
 ### 3. Danh sách diễn giả
 
-* **Anh Tịnh** – AWS Community Builder *(Diễn giả chia sẻ và demo về Kiro, Kiro CLI và AI-DLC)*
+* **Duy Khánh** – FCJ Admin (thành viên team FCJ)
+* **Phúc Khang** – Thành viên của FCJ (FCAJ)
+* **Lê Tấn Lực** – Cloud Native Engineer tại LBC Corporation
+* **Nguyễn Văn Duy Khiêm** – DevOps Engineer tại Style Solution
+* **Đỗ Hoàng Hiếu** – CloudOps Engineer *(tên doanh nghiệp chưa đề cập trong video)*
 
 ---
 
 ### 4. Nội dung nổi bật
 
-#### Phần 1: Chia sẻ & Demo về Kiro, Kiro CLI và AI-DLC (Diễn giả: Anh Tịnh)
-* **Từ SDLC truyền thống đến AI-DLC:** Ôn lại quy trình phát triển phần mềm truyền thống (planning, requirement analysis, design, implementation, testing, deployment, maintenance) vốn đòi hỏi đội ngũ lớn và thời gian dài. Mô hình **AI-DLC** của AWS vận hành theo vòng lặp: AI đề xuất kế hoạch hoặc tác vụ, con người phê duyệt (approve) hoặc phản hồi để AI điều chỉnh và thực thi tiếp cho đến khi đạt kết quả.
-* **Tổng quan về Kiro & Kiro CLI:** Kiro tích hợp nhiều mô hình AI (Claude, ChatGPT và các model của Amazon) và hỗ trợ kết nối từ xa—có thể để máy tính chạy ở nhà 24/7 và dùng điện thoại kết nối vào Kiro CLI để giao việc mọi lúc.
-* **Cơ chế Harness & Chuyển đổi công cụ linh hoạt:** **Harness** là lớp công cụ và môi trường điều phối model AI làm việc hiệu quả hơn. Tính năng Harness trong Kiro cho phép chuyển đổi giữa các công cụ hoặc tài khoản khác nhau (ví dụ khi hết 50 credit có thể chuyển sang Claude Code hoặc local model qua OpenCode) mà vẫn giữ nguyên phiên làm việc (session) hiện tại, đồng thời hỗ trợ thiết lập kết nối MCP (như Figma) ngay trong khung chat.
-* **Kirobot (Personal Digital Assistant – PDA) và Quản lý Context / Memory:** Khi chat quá dài trên một session đơn lẻ, *context window* dễ bị nén (khoảng 70%) gây mất thông tin hoặc tốn token. **Kirobot** đóng vai trò như Project Manager (PDA), tự động tạo nhiều session con độc lập để xử lý song song việc research, clone code hay viết bài mà không làm nhiễu ngữ cảnh chính, đồng thời lưu **Memory (Lesson Learned / Experience)** với độ tin cậy 50%–100% cho các dự án sau.
+#### Phiên 1: From Secure Code to Safe Release (Diễn giả: Duy Khánh)
+* **Tổng quan về CloudOps:** Giải quyết bài toán vận hành hạ tầng cho nhiều nhóm phát triển song song, bao gồm quản lý chi phí, cung cấp hạ tầng bằng Infrastructure as Code (IaC), phân quyền (AWS IAM), quản trị hệ thống (Service Control Policy, AWS Config), giám sát và xử lý sự cố.
+* **Bảo mật mã nguồn với Snyk & Shift Left Security:** Đẩy hoạt động kiểm thử bảo mật về giai đoạn đầu của quy trình phát triển phần mềm để giảm chi phí khắc phục. Công cụ **Snyk** được giới thiệu để quét lỗ hổng mã nguồn tĩnh (SQL injection, prompt injection), phát hiện lỗ hổng CVE trong thư viện phụ thuộc và gợi ý bản vá, cũng như quét container base image và IaC.
+* **Chiến lược Deploy an toàn:** Phân tích rủi ro của kiểu triển khai *Big Bang* (ghi đè trực tiếp lên bản cũ) và so sánh 3 chiến lược thay thế: **Rolling** (thay tuần tự từng phần, rollback chậm), **Blue-Green** (nhân đôi hạ tầng và chuyển traffic, rollback nhanh) và **Canary** (triển khai cho một tỷ lệ nhỏ người dùng trước khi mở rộng dần).
+* **Release an toàn với LaunchDarkly:** Phân biệt rõ **Deploy** (đưa code lên môi trường) và **Release** (người dùng nhìn thấy tính năng); sử dụng **Feature Flag** qua LaunchDarkly để bật/tắt tính năng theo nhóm người dùng và rollback tức thì khi phát sinh lỗi.
 
-#### Phần 2: Mini Hackathon – Thực hành "Build" với 50 Credit
-* **Chuẩn bị & Thiết lập:** Người tham gia quét 3 mã QR trên màn chiếu gồm: (1) GitHub repository chuẩn bị sẵn file Markdown, skill (như vẽ sơ đồ kiến trúc) và quy trình cho Kiro; (2) Quy tắc hackathon; (3) Form nộp bài, kèm hướng dẫn chọn *workspace* và các chế độ chạy Normal, Read-only hoặc YOLO.
-* **Thử thách giới hạn tài nguyên:** Các nhóm xây dựng ứng dụng full-stack (frontend, backend, API đơn giản, có thể deploy lên tài khoản AWS miễn phí) trong giới hạn **50 credit**, mô phỏng bài toán thực tế khi ngân sách tài nguyên có hạn.
-* **Demo thực chiến:** Ban tổ chức demo trực tiếp kịch bản giao toàn bộ tác vụ đọc đề, clone repository, khởi tạo dự án và soạn bài đăng LinkedIn cho Kirobot tự động điều phối các session con chạy song song.
+#### Phiên 2: Tự động hóa CloudOps – Build, Break, Heal (Diễn giả: Phúc Khang)
+* **Chuyển dịch mô hình vận hành:** Từ ví dụ 50 lập trình viên khiến đội CloudOps mất 150/200 giờ công mỗi tuần chỉ để tạo môi trường, phiên chia sẻ đặt mục tiêu chuyển từ vận hành thủ công sang **Self-service**, **Self-healing** và **Autonomous**.
+* **Build (Standardize – Hạ tầng là sản phẩm):** Xây dựng Internal Developer Platform bằng **Backstage** để lập trình viên tự tạo môi trường theo "Golden Path" (tích hợp sẵn code mẫu, Dockerfile, Terraform, GitHub Actions xác thực qua OIDC không lưu khóa dài hạn, đẩy image lên **Amazon ECR** và chạy trên **Amazon ECS Fargate**, kèm giới hạn AWS IAM và tag bắt buộc). Kết hợp **Ephemeral Environments** tự tạo môi trường tạm theo từng Pull Request và tự xóa khi đóng PR hoặc hết thời gian sống (TTL).
+* **Break (Prove – Chủ động thử lỗi với Chaos Engineering):** Áp dụng quy trình 4 bước (*Steady State, Hypothesis, Inject Fault, Observe*) bằng **AWS Fault Injection Service (FIS)** kết hợp cảm biến dừng khẩn cấp **Amazon CloudWatch** để kiểm thử khả năng chịu lỗi (như dừng 1 task trên Amazon ECS) trong phạm vi blast radius kiểm soát được.
+* **Heal (Automate – Vòng lặp tự chữa lành):** Xây dựng vòng lặp *Detect – Decide – Act – Verify*: phát hiện bất thường qua **Amazon CloudWatch Alarm**, chuyển sự kiện qua **Amazon EventBridge** tới **AWS Step Functions** để quyết định, thực thi rollback trên ECS bằng **AWS Lambda** hoặc **AWS Systems Manager (SSM) Automation**, sau đó xác minh lại.
+* **Agentic Ops:** Giới thiệu 3 cấp độ tự động hóa gồm *Automation* (chạy theo luật định sẵn), *AIOps* (đọc metric/log và gợi ý) và *Agentic Ops* (AI Agent tự điều tra theo vòng lặp, tra cứu runbook bằng RAG và đề xuất xử lý dưới quyền tối thiểu có con người phê duyệt).
 
-#### Phần 3: Nộp bài, Đánh giá & Quay số may mắn (Lucky Draw)
-* **Yêu cầu đầu ra (Artifacts):** Mỗi nhóm nộp một form gồm link GitHub repository (mã nguồn frontend, backend, hạ tầng) và link bài viết trên LinkedIn (hoặc AWS Builder Center) kèm ảnh selfie hoặc sơ đồ kiến trúc cùng hashtag `AWS reinvent 2026 watch and build party Hồ Chí Minh City`.
-* **Tổng kết & Trao thưởng:** Chương trình ghi nhận **51 bài nộp** trước khi chốt danh sách quay thưởng; ban tổ chức chạy trò chơi đua vịt trao quà (bình nước, áo, nón, túi) cho các nhóm trúng giải, còn kết quả chấm điểm chuyên môn được thông báo qua email sau sự kiện.
+#### Phiên 3: Kết nối mạng Multi-Account trên AWS trong bài toán Ngân hàng (Diễn giả: Lê Tấn Lực & Nguyễn Văn Duy Khiêm)
+* **Tách Account & Kiến thức nền tảng VPC:** Các ngân hàng tách riêng AWS Account theo nghiệp vụ (Mobile App, Payment, Fraud, Lending, Data) để đáp ứng tuân thủ (compliance) và cô lập rủi ro. Ôn lại các thành phần cốt lõi gồm CIDR block (AWS giữ lại 5 IP trong mỗi subnet), Route Table, Security Group và Network ACL.
+* **VPC Peering & Phần cứng AWS Nitro:** Cho phép giao tiếp trực tiếp giữa các VPC không qua Internet, sử dụng Nitro Card for VPC để mã hóa gói tin ở tầng phần cứng. Nhược điểm là không có tính chất bắc cầu (no transitive routing), không được trùng dải IP và rất khó quản lý khi số lượng VPC tăng cao (10 VPC cần 45 kết nối peering, 20 VPC cần 190 kết nối).
+* **AWS Transit Gateway & Kiến trúc Hub-and-Spoke:** Đóng vai trò trạm trung chuyển tập trung (hỗ trợ tới 5.000 attachment) được chia sẻ cho toàn Organization qua **AWS Resource Access Management (AWS RAM)**. Hỗ trợ cô lập môi trường Dev/Prod bằng Route Table (association & propagation), gom NAT Gateway và Firewall vào một **Egress VPC** chung, đồng thời kết nối với hạ tầng on-premises (Core Banking) qua **AWS Site-to-Site VPN** hoặc **AWS Direct Connect**.
+* **Inspection VPC & Gateway Load Balancer:** Triển khai Security Account riêng chứa Inspection VPC với các Firewall VM đứng sau **Gateway Load Balancer** để cân bằng tải và mở rộng ngang; bật **Appliance Mode** trên Transit Gateway để tránh rớt gói tin khi đi qua các AZ khác nhau.
+* **Lựa chọn giải pháp theo quy mô:** Với 2–3 VPC nên dùng VPC Peering để tiết kiệm chi phí; từ 3 VPC trở lên hoặc cần phân tách môi trường và kết nối on-premises, doanh nghiệp chọn **AWS Transit Gateway** để tối ưu công sức vận hành.
+
+#### Phiên 4: High Availability (HA) trong doanh nghiệp (Diễn giả: Đỗ Hoàng Hiếu)
+* **Kiến trúc Multi-AZ thực tế:** Qua trò chơi tương tác *"Sống hay Sập"* với 4 kịch bản, diễn giả chỉ ra hệ thống dù vẽ Multi-AZ vẫn có thể sập nếu tồn tại điểm lỗi đơn lẻ (ví dụ NAT Gateway chỉ đặt ở AZ gặp sự cố) hoặc cấu hình Health Check sai.
+* **Phân loại sự cố & Chỉ số HA:** Phân biệt các mức sự cố từ tắt instance, mất cả AZ đến lỗi xám (**gray failure** – hệ thống đã hỏng nhưng Health Check vẫn báo xanh). Trình bày các chỉ số bắt buộc khi thiết kế HA gồm **RTO** (Recovery Time Objective), **RPO** (Recovery Point Objective), **SLO** (Service Level Objective) và công thức tính Availability.
+* **Static Stability & Control Plane vs. Data Plane:** Áp dụng nguyên tắc dự phòng sẵn $N/(N-1)$ để hệ thống tự gánh tải ngay khi mất một AZ mà không phải phụ thuộc vào Control Plane (tạo thêm tài nguyên mới lúc sự cố), ưu tiên cơ chế khôi phục dựa trên Data Plane.
+* **Tinh chỉnh Health Check & Kiểm thử:** Lưu ý các thông số mặc định của **Application Load Balancer (ALB)** và **Auto Scaling Group** (interval 30 giây, grace period 300 giây, deregistration delay, tránh để matcher nhận cả mã lỗi `401/403/404`). Giới thiệu các công cụ kiểm chứng như **ARC Zonal Shift**, **AWS FIS** và **AWS Resilience Hub**.
+
+#### Hoạt động tổng kết: Minigame Quiz "Đánh Boss"
+* Sinh viên quét mã QR tham gia nền tảng quiz nội bộ do nhóm phát triển, đồng lòng trả lời câu hỏi ôn tập để đánh boss và trao quà (nón cùng bộ sticker AWS) cho top 5 người chơi đạt điểm cao nhất.
 
 ---
 
 ### 5. Bài học rút ra & Ứng dụng thực tế
 
-1. **Áp dụng quy trình AI-DLC (Human-in-the-loop):** Thiết lập vòng lặp để AI đề xuất kế hoạch, con người kiểm duyệt từng bước rồi mới triển khai giúp đảm bảo chất lượng và rút ngắn thời gian phát triển sản phẩm trên AWS.
-2. **Tối ưu Context Window và chi phí vận hành AI:** Tách các tác vụ độc lập (tìm hiểu tài liệu, viết code, soạn báo cáo) ra các session riêng biệt như Kirobot giúp tránh tràn ngữ cảnh, giảm lượng token tiêu thụ và tận dụng tốt ngân sách credit giới hạn.
-3. **Tận dụng Harness và MCP để linh hoạt công cụ:** Kết hợp công cụ ngoài (như Figma qua MCP) cùng khả năng chuyển đổi model/môi trường giữ nguyên phiên giúp cả nhóm nhanh chóng hiện thực hóa ý tưởng thành sản phẩm chạy trên AWS.
-4. **Chuẩn hóa cách đóng gói dự án và chia sẻ cộng đồng:** Mọi dự án thực hành trên AWS nên được đóng gói đầy đủ mã nguồn frontend, backend và hạ tầng trên GitHub, kèm sơ đồ kiến trúc và bài viết giới thiệu trên LinkedIn hoặc AWS Builder Center.
+1. **Áp dụng "Shift Left Security" và tách biệt Deploy với Release:** Tích hợp công cụ quét lỗ hổng (như Snyk) ngay từ bước viết code/CI và ưu tiên các chiến lược triển khai an toàn (Blue-Green, Canary hoặc Feature Flag với LaunchDarkly) thay cho Big Bang để giảm thiểu rủi ro khi cập nhật hệ thống production.
+2. **Chuẩn hóa hạ tầng tự phục vụ và chủ động kiểm thử lỗi:** Khi làm dự án nhóm trên AWS, có thể xây dựng template chuẩn (Terraform, GitHub Actions với OIDC, Amazon ECS Fargate) kết hợp giới hạn quyền AWS IAM chặt chẽ; đồng thời diễn tập sự cố bằng AWS FIS và tự động hóa cảnh báo/rollback qua Amazon CloudWatch, Amazon EventBridge, AWS Step Functions và AWS Lambda.
+3. **Thiết kế mạng Multi-Account có khả năng mở rộng:** Không dồn toàn bộ tài nguyên vào một AWS Account duy nhất khi xây dựng hệ thống lớn; khi có từ 3 VPC trở lên hoặc cần kết nối hạ tầng tại chỗ (AWS Site-to-Site VPN / AWS Direct Connect), nên chuyển sang AWS Transit Gateway kết hợp AWS RAM và Inspection VPC để quản trị tập trung và đảm bảo bảo mật.
+4. **Thiết kế High Availability thực chất (tránh "Multi-AZ trên giấy"):** Cần xác định rõ chỉ số RTO, RPO, SLO ngay từ đầu; loại bỏ các điểm lỗi đơn lẻ (như NAT Gateway chỉ đặt ở một AZ), tính toán Static Stability ($N/(N-1)$) và cấu hình đúng Health Check trên ALB/Auto Scaling Group để tránh lỗi xám.
+5. **Chủ động đào sâu từ các từ khóa thực tế:** Kiến thức doanh nghiệp trong sự kiện ở mức độ chuyên sâu (300–400), vì vậy việc ghi lại các từ khóa và tự thực hành thêm sau workshop sẽ giúp chuyển hóa nhanh kiến thức thành kỹ năng khi bước vào dự án thực tế.
 
 #### Một số hình ảnh khi tham gia sự kiện
 
-![Ảnh check-in sự kiện AWS re:Invent Watch and Build Party](/images/4-EventParticipated/event2-checkin.jpg)
+![Ảnh check-in sự kiện FCAJ x FPTU: Cloud Mastery](/images/4-EventParticipated/event2-checkin.jpg)
+
+![Ảnh check-out sự kiện FCAJ x FPTU: Cloud Mastery](/images/4-EventParticipated/event2-checkout.jpg)

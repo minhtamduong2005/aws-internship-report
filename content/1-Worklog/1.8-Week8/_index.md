@@ -8,21 +8,21 @@ pre: " <b> 1.8. </b> "
 
 ### Week 8 Objectives:
 
-* Build event-driven compute functions with AWS Lambda.
-* Expose serverless backends as REST/HTTP APIs using Amazon API Gateway.
-* Decouple microservices reliably using Amazon SQS, SNS, and Step Functions.
+* Monitor AWS resources using Amazon CloudWatch Metrics, Logs, Dashboards, and Alarms.
+* Automate event-driven responses with Amazon EventBridge.
+* Define and provision AWS infrastructure declaratively using AWS CloudFormation.
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 1 | - Learn Serverless concepts & AWS Lambda (Execution Role, Triggers, Cold Start, Layers) <br> - **Practice:** Write a Python/Node.js Lambda function triggered by S3 upload events | 11/16/2026 | 11/16/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Learn Amazon API Gateway (REST API vs HTTP API, CORS, Authorizers) <br> - **Practice:** Build a CRUD serverless API connecting API Gateway, Lambda, and DynamoDB | 11/17/2026 | 11/17/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn Amazon SQS (Standard vs FIFO, Dead-Letter Queue) & Amazon SNS (Pub/Sub) <br> - **Practice:** Implement the fan-out pattern (SNS -> SQS -> Lambda) | 11/18/2026 | 11/18/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn AWS Step Functions for workflow orchestration <br> - **Practice:** Design a simple state machine chaining multiple Lambda functions | 11/19/2026 | 11/19/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Learn Amazon Cognito for user authentication in serverless apps <br> - Test and debug serverless logs via CloudWatch | 11/20/2026 | 11/20/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Learn Amazon CloudWatch Metrics, Custom Metrics, and Dashboards <br> - **Practice:** Create CloudWatch Alarms integrated with SNS email notifications | 11/16/2026 | 11/16/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Learn CloudWatch Logs & CloudWatch Agent on EC2 <br> - **Practice:** Install CloudWatch Agent to stream system/application logs and memory metrics | 11/17/2026 | 11/17/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Learn Amazon EventBridge (Rules, Schedules, Event Buses) <br> - **Practice:** Create an EventBridge rule to trigger notifications on EC2 state changes | 11/18/2026 | 11/18/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Learn Infrastructure as Code (IaC) concepts & AWS CloudFormation YAML syntax <br> - **Practice:** Write a CloudFormation template to provision a VPC and an EC2 instance | 11/19/2026 | 11/19/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Learn CloudFormation Stacks, Drift Detection, and Stack Sets <br> - Review AWS CDK / Terraform overview for modern IaC workflows | 11/20/2026 | 11/20/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 8 Achievements:
 
-* Built a fully functional serverless CRUD API using API Gateway, AWS Lambda, and DynamoDB.
-* Implemented asynchronous decoupling with SQS, SNS, and Dead-Letter Queues.
-* Orchestrated multi-step serverless workflows using AWS Step Functions.
+* Built CloudWatch dashboards and alarms to monitor CPU, memory, and application logs in real time.
+* Automated operational alerts using EventBridge and SNS.
+* Provisioned and tore down repeatable AWS environments cleanly using CloudFormation templates.

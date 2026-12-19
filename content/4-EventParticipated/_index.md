@@ -20,21 +20,21 @@ During my internship, I participated in three events. Each one was a memorable e
 ---
 
 ### [Event 2](4.2-event2/)  
-&emsp;**Event Name:** AWS re:Invent Watch and Build Party  
-
-&emsp;**Date & Time:** 09:00 – 12:00, December 5, 2026  
-
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
-
-&emsp;**Role:** Attendee / Team Participant  
-
----
-
-### [Event 3](4.3-event3/)  
 &emsp;**Event Name:** FCAJ x FPTU: Cloud Mastery  
 
 &emsp;**Date & Time:** 09:00 – 12:00, December 12, 2026  
 
 &emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+
+&emsp;**Role:** Attendee  
+
+---
+
+### [Event 3](4.3-event3/)  
+&emsp;**Event Name:** The Software Factory: What It Means for the Next Generation  
+
+&emsp;**Date & Time:** 09:00 – 12:00, December 19, 2026  
+
+&emsp;**Location:** Bitexco Financial Tower, Ho Chi Minh City  
 
 &emsp;**Role:** Attendee  

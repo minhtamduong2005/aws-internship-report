@@ -8,21 +8,21 @@ pre: " <b> 1.7. </b> "
 
 ### Week 7 Objectives:
 
-* Monitor AWS resources using Amazon CloudWatch Metrics, Logs, Dashboards, and Alarms.
-* Automate event-driven responses with Amazon EventBridge.
-* Define and provision AWS infrastructure declaratively using AWS CloudFormation.
+* Deploy and manage relational databases using Amazon RDS (Multi-AZ, Read Replicas, Automated Backups).
+* Understand NoSQL data modeling with Amazon DynamoDB (Partition Key, Sort Key, GSI/LSI).
+* Improve read performance using Amazon ElastiCache (Redis/Memcached).
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 1 | - Learn Amazon CloudWatch Metrics, Custom Metrics, and Dashboards <br> - **Practice:** Create CloudWatch Alarms integrated with SNS email notifications | 11/09/2026 | 11/09/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Learn CloudWatch Logs & CloudWatch Agent on EC2 <br> - **Practice:** Install CloudWatch Agent to stream system/application logs and memory metrics | 11/10/2026 | 11/10/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn Amazon EventBridge (Rules, Schedules, Event Buses) <br> - **Practice:** Create an EventBridge rule to trigger notifications on EC2 state changes | 11/11/2026 | 11/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn Infrastructure as Code (IaC) concepts & AWS CloudFormation YAML syntax <br> - **Practice:** Write a CloudFormation template to provision a VPC and an EC2 instance | 11/12/2026 | 11/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Learn CloudFormation Stacks, Drift Detection, and Stack Sets <br> - Review AWS CDK / Terraform overview for modern IaC workflows | 11/13/2026 | 11/13/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Learn Amazon RDS fundamentals, DB Subnet Groups, and Parameter Groups <br> - **Practice:** Launch a MySQL/PostgreSQL RDS instance in a Private Subnet and connect from EC2 | 11/09/2026 | 11/09/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Learn RDS Multi-AZ (High Availability) vs Read Replicas (Scalability) & Snapshots <br> - **Practice:** Test Multi-AZ failover and create a Read Replica | 11/10/2026 | 11/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Learn Amazon Aurora architecture & Aurora Serverless <br> - Review database migration options with AWS DMS | 11/11/2026 | 11/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Learn Amazon DynamoDB: Tables, Items, Partition/Sort Keys, RCU/WCU, GSI <br> - **Practice:** Create a DynamoDB table and perform CRUD operations via AWS CLI / SDK | 11/12/2026 | 11/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Learn Amazon ElastiCache (Redis) for caching & session storage <br> - Summarize database selection criteria (RDS vs DynamoDB vs ElastiCache) | 11/13/2026 | 11/13/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 7 Achievements:
 
-* Built CloudWatch dashboards and alarms to monitor CPU, memory, and application logs in real time.
-* Automated operational alerts using EventBridge and SNS.
-* Provisioned and tore down repeatable AWS environments cleanly using CloudFormation templates.
+* Deployed a secure Amazon RDS instance inside private subnets with automated backups.
+* Understood the distinction between Multi-AZ for availability and Read Replicas for read scaling.
+* Designed and queried a NoSQL table in Amazon DynamoDB using primary keys and Global Secondary Indexes.

@@ -8,21 +8,21 @@ pre: " <b> 1.6. </b> "
 
 ### Week 6 Objectives:
 
-* Deploy and manage relational databases using Amazon RDS (Multi-AZ, Read Replicas, Automated Backups).
-* Understand NoSQL data modeling with Amazon DynamoDB (Partition Key, Sort Key, GSI/LSI).
-* Improve read performance using Amazon ElastiCache (Redis/Memcached).
+* Master Amazon S3 storage classes, bucket policies, versioning, and lifecycle rules.
+* Host a static website on S3 and accelerate delivery globally with Amazon CloudFront.
+* Compare S3, EBS, and Amazon EFS for different workload requirements.
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 1 | - Learn Amazon RDS fundamentals, DB Subnet Groups, and Parameter Groups <br> - **Practice:** Launch a MySQL/PostgreSQL RDS instance in a Private Subnet and connect from EC2 | 11/02/2026 | 11/02/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Learn RDS Multi-AZ (High Availability) vs Read Replicas (Scalability) & Snapshots <br> - **Practice:** Test Multi-AZ failover and create a Read Replica | 11/03/2026 | 11/03/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn Amazon Aurora architecture & Aurora Serverless <br> - Review database migration options with AWS DMS | 11/04/2026 | 11/04/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn Amazon DynamoDB: Tables, Items, Partition/Sort Keys, RCU/WCU, GSI <br> - **Practice:** Create a DynamoDB table and perform CRUD operations via AWS CLI / SDK | 11/05/2026 | 11/05/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Learn Amazon ElastiCache (Redis) for caching & session storage <br> - Summarize database selection criteria (RDS vs DynamoDB vs ElastiCache) | 11/06/2026 | 11/06/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Learn Amazon S3 fundamentals: Buckets, Objects, Storage Classes, Versioning <br> - **Practice:** Create S3 buckets and manage objects via Console & AWS CLI | 11/02/2026 | 11/02/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Learn S3 Security (Bucket Policy, Block Public Access, Pre-signed URLs) & Lifecycle Rules <br> - **Practice:** Configure lifecycle transitions to Glacier and generate Pre-signed URLs | 11/03/2026 | 11/03/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Learn S3 Static Website Hosting & Cross-Region Replication (CRR) <br> - **Practice:** Deploy a static HTML/CSS site on S3 | 11/04/2026 | 11/04/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Learn Amazon CloudFront (CDN, Edge Locations, Origin Access Control - OAC) <br> - **Practice:** Distribute the S3 website securely via CloudFront with OAC | 11/05/2026 | 11/05/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Learn Amazon EFS (shared NFS storage across AZs) <br> - **Practice:** Create an EFS file system and mount it simultaneously on two EC2 instances | 11/06/2026 | 11/06/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 6 Achievements:
 
-* Deployed a secure Amazon RDS instance inside private subnets with automated backups.
-* Understood the distinction between Multi-AZ for availability and Read Replicas for read scaling.
-* Designed and queried a NoSQL table in Amazon DynamoDB using primary keys and Global Secondary Indexes.
+* Configured S3 versioning, lifecycle policies, and secure object sharing via Pre-signed URLs.
+* Built a static website on S3 fronted by CloudFront using Origin Access Control (OAC) while keeping the S3 bucket private.
+* Mounted Amazon EFS across multiple EC2 instances in different Availability Zones.

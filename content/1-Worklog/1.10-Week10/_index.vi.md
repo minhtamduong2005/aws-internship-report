@@ -8,21 +8,21 @@ pre: " <b> 1.10. </b> "
 
 ### Mục tiêu tuần 10:
 
-* Khám phá các dịch vụ AI dựng sẵn của AWS (Rekognition, Comprehend, Textract, Translate, Polly).
-* Hiểu về Amazon Bedrock, các mô hình nền tảng (Foundation Models), Prompt Engineering và Knowledge Bases (RAG).
-* Tích hợp tính năng Generative AI vào ứng dụng Serverless trên AWS.
+* Đóng gói ứng dụng web bằng Docker và lưu trữ image trên Amazon ECR.
+* Triển khai và mở rộng container không cần quản lý server với Amazon ECS trên AWS Fargate.
+* Tự động hóa quy trình build và deploy với AWS CodeBuild / CodePipeline và GitHub Actions.
 
 ### Các công việc cần triển khai trong tuần này:
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | ---- | --------- | ------------ | --------------- | -------------- |
-| 1 | - Tìm hiểu tổng quan hệ sinh thái AI/ML của AWS: AI Services, SageMaker, Amazon Bedrock <br> - **Thực hành:** Thử nghiệm Amazon Rekognition & Textract qua Console / SDK | 30/11/2026 | 30/11/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Tìm hiểu Amazon Bedrock: Foundation Models (Claude, Titan, Llama), Model Access, Playground <br> - **Thực hành:** Gọi API Amazon Bedrock từ AWS Lambda bằng boto3 | 01/12/2026 | 01/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Tìm hiểu kỹ thuật RAG (Retrieval-Augmented Generation) & Amazon Bedrock Knowledge Bases <br> - **Thực hành:** Nạp tài liệu mẫu từ S3 vào Bedrock Knowledge Bases | 02/12/2026 | 02/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Tìm hiểu Amazon Bedrock Agents & Guardrails để kiểm soát đầu ra AI an toàn <br> - Trải nghiệm Amazon Q Developer hỗ trợ lập trình | 03/12/2026 | 03/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Thảo luận và chốt đề tài, kiến trúc cho dự án cuối kỳ / Workshop <br> - Phác thảo bản đề xuất dự án (Proposal) | 04/12/2026 | 04/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Tìm hiểu Docker cơ bản (Dockerfile, Image, Container, Multi-stage build) <br> - **Thực hành:** Đóng gói một ứng dụng web mẫu bằng Docker và chạy thử local | 30/11/2026 | 30/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Tìm hiểu Amazon ECR (Elastic Container Registry) <br> - **Thực hành:** Tạo repository trên ECR, đăng nhập qua AWS CLI và push Docker image | 01/12/2026 | 01/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Tìm hiểu Amazon ECS (Cluster, Task Definition, Service) & AWS Fargate <br> - **Thực hành:** Triển khai container lên ECS Fargate phía sau Application Load Balancer | 02/12/2026 | 02/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Tìm hiểu quy trình CI/CD với AWS CodeBuild, CodeDeploy và CodePipeline <br> - **Thực hành:** Thiết lập pipeline tự động build và deploy từ GitHub lên ECR/ECS | 03/12/2026 | 03/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu GitHub Actions cho triển khai web tĩnh và container <br> - Tìm hiểu tổng quan về Amazon EKS (Kubernetes trên AWS) | 04/12/2026 | 04/12/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 10:
 
-* Tích hợp thành công dịch vụ AI và API Amazon Bedrock vào hàm AWS Lambda.
-* Hiểu cách kiến trúc RAG và Bedrock Knowledge Bases kết hợp dữ liệu riêng với mô hình ngôn ngữ lớn.
-* Chốt được đề tài, phạm vi và kiến trúc cho dự án Workshop cuối kỳ.
+* Đóng gói được Docker image tối ưu và đẩy lên Amazon ECR.
+* Triển khai ứng dụng container lên Amazon ECS Fargate mà không cần quản lý máy chủ EC2.
+* Thiết lập thành công quy trình CI/CD tự động hóa việc build và triển khai.

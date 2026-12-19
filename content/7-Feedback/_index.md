@@ -9,41 +9,41 @@ pre: " <b> 7. </b> "
 ### Overall Evaluation
 
 **1. Working Environment**  
-The environment at First Cloud AI Journey is open, friendly, and practical. Both mentors and fellow interns are approachable when someone gets stuck on a lab or configuration issue. Having clear weekly milestones and structured documentation also makes it easier to stay on track.
+The working environment is very serious and disciplined. It created strong motivation to learn and helped me stay focused on studying and working for hours at a time.
 
 **2. Support from Mentor / Team Admin**  
-Mentors are patient and willing to explain concepts when I ask, while still encouraging me to debug and find the root cause on my own first. The admin team is supportive with onboarding, schedules, and general logistics throughout the internship.
+The mentors and admins support interns very well. They are friendly, quick to help whenever someone needs it, and share new information with everyone in a timely and clear way.
 
 **3. Relevance of Work to Academic Major**  
-As an Information Technology student, the topics covered—networking, Linux, databases, containers, and cloud architecture—connect directly with what I learned at university, while bridging the gap between classroom theory and real cloud deployments.
+The work is somewhat different from the specialization I originally wanted. However, it still added related knowledge and new perspectives, and I highly value everything I learned.
 
 **4. Learning & Skill Development Opportunities**  
-Besides technical AWS skills, the program helped me build habits around writing daily/weekly worklogs, structuring technical reports in Markdown/Hugo, and collaborating with Git. These are practical skills that will be useful in future software or cloud roles.
+First, I improved my soft skills, especially communication and teamwork. I also learned much more about Git, DevOps, and CloudOps, especially through the events I attended.
 
 **5. Company Culture & Team Spirit**  
-Everyone respects each other's time and ideas. Whenever someone runs into an error—such as IAM permission issues or networking misconfigurations—teammates are quick to share what worked for them, which creates a supportive learning atmosphere.
+Very good. The environment is professional, and it shows in how people work together.
 
 **6. Internship Policies / Benefits**  
-The flexible schedule and access to structured AWS study materials, workshops, and community events are valuable benefits for students who are balancing academic coursework and internship tasks.
+Very good. The policies are clear, the instructions are easy to follow, and there is flexibility in when to come to the office. The benefits are also great: joining events broadened my knowledge and gave me practical experience beyond the university environment.
 
 ---
 
 ### Additional Questions
 
 - **What did you find most satisfying during your internship?**  
-  Being able to build and deploy a complete cloud architecture from scratch by myself, instead of only reading theory.
+  Being exposed to a real working environment.
 
 - **What do you think the program should improve for future interns?**  
-  Some intermediate weeks cover quite a lot of services in a short time; adding a short Q&A or common-pitfalls recap session at the end of those weeks would help newcomers absorb the material more comfortably.
+  Adding a few physical facilities, for example a place with free drinking water.
 
 - **If recommending to a friend, would you suggest they intern here? Why or why not?**  
-  Yes, especially for students who want a structured, hands-on introduction to AWS and are willing to learn actively through labs and self-study.
+  I mentioned the program to friends but did not invite them, because I think joining needs the permission of their universities, which have to coordinate with the company.
 
 ---
 
 ### Suggestions & Expectations
 
 - **Suggestions to improve the internship experience:**  
-  Sharing a few real-world troubleshooting checklists (for VPC, IAM, or billing alerts) early in the program would save beginners a lot of trial-and-error time.
+  Reduce the number of admins observing the members.
 - **Would you like to continue engaging with this community in the future?**  
-  Yes, I hope to keep participating in AWS Study Group events and continue learning deeper cloud and AI topics after the internship.
+  Of course, because I gained a lot of useful knowledge from it.

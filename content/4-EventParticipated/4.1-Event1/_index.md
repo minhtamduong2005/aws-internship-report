@@ -71,6 +71,6 @@ pre: " <b> 4.1. </b> "
 
 #### Event Photos
 
-![Attendee badge at AWS Cloud and AI Day Hanoi](/images/4-EventParticipated/event1-badge.jpg)
-
 ![Check-in at AWS Cloud and AI Day Hanoi](/images/4-EventParticipated/event1-checkin.jpg)
+
+![Check-out at AWS Cloud and AI Day Hanoi](/images/4-EventParticipated/event1-checkout.jpg)

@@ -71,6 +71,6 @@ pre: " <b> 4.1. </b> "
 
 #### Một số hình ảnh khi tham gia sự kiện
 
-![Thẻ tham dự sự kiện AWS Cloud and AI Day Hanoi](/images/4-EventParticipated/event1-badge.jpg)
-
 ![Ảnh check-in tại sự kiện AWS Cloud and AI Day Hanoi](/images/4-EventParticipated/event1-checkin.jpg)
+
+![Ảnh check-out tại sự kiện AWS Cloud and AI Day Hanoi](/images/4-EventParticipated/event1-checkout.jpg)

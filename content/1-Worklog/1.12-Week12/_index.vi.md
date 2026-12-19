@@ -8,21 +8,22 @@ pre: " <b> 1.12. </b> "
 
 ### Mục tiêu tuần 12:
 
-* Rà soát dự án theo 6 trụ cột của AWS Well-Architected Framework.
-* Dọn dẹp các tài nguyên thử nghiệm không dùng đến để tối ưu chi phí và kiểm tra hóa đơn.
-* Hoàn thiện toàn bộ Báo cáo thực tập song ngữ, phần Tự đánh giá và Đóng góp ý kiến.
+* Tích hợp và hoàn thiện Workshop song ngữ trong website báo cáo.
+* Deploy website và xử lý các lỗi triển khai.
+* Thực hiện video demo, bản tóm tắt dự án và nộp báo cáo.
 
 ### Các công việc cần triển khai trong tuần này:
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | ---- | --------- | ------------ | --------------- | -------------- |
-| 1 | - Rà soát hệ thống theo AWS Well-Architected Framework (Bảo mật, Độ tin cậy, Tối ưu chi phí) <br> - Tinh chỉnh nội dung Workshop theo góp ý của mentor | 14/12/2026 | 14/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Kiểm tra lại quy trình dọn dẹp tài nguyên và đối chiếu AWS Billing Dashboard <br> - Hoàn thiện mục Các bài blog và Sự kiện đã tham gia | 15/12/2026 | 15/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Hoàn thành mục Tự đánh giá và Chia sẻ, đóng góp ý kiến <br> - Rà soát chính tả, liên kết và hình ảnh trên cả hai phiên bản Anh - Việt | 16/12/2026 | 16/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Rà soát định dạng, tính đồng bộ song ngữ, hình ảnh và liên kết trên toàn bộ trang Hugo <br> - Kiểm tra quá trình deploy trên GitHub Pages và đường dẫn live | 17/12/2026 | 17/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Kiểm tra tổng thể 7 mục báo cáo lần cuối trên trang web live <br> - Nộp link báo cáo thực tập online và hoàn tất chương trình | 18/12/2026 | 18/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | Tích hợp các phần Workshop của nhóm (Phần 1–3, Testing, Cost, Clean-up) vào website báo cáo | 14/12/2026 | 14/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
+| 2 | Dịch và đồng bộ các trang Workshop tiếng Anh – tiếng Việt; deploy website bằng GitHub Actions. **Sự cố:** deploy lỗi do chủ repo chưa chọn nguồn GitHub Pages (nhánh `gh-pages`) trong Settings; đã khắc phục sau khi chọn nguồn | 15/12/2026 | 15/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
+| 3 | Viết bản tóm tắt dự án (`.md`) và rà soát toàn bộ nội dung Workshop | 16/12/2026 | 16/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
+| 4 | Quay video demo 6 kịch bản. Video phải quay lại 2 lần do nói vấp nhiều | 17/12/2026 | 17/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
+| 5 | Tải video lên, nhúng vào trang Demo, kiểm tra lần cuối và nộp báo cáo | 18/12/2026 | 18/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
 
 ### Kết quả đạt được tuần 12:
 
-* Đánh giá và tối ưu được kiến trúc dự án theo chuẩn AWS Well-Architected Framework.
-* Dọn dẹp toàn bộ tài nguyên thừa, đảm bảo không phát sinh chi phí ngoài ý muốn.
-* Hoàn thiện và xuất bản đầy đủ Báo cáo thực tập song ngữ lên GitHub Pages.
+* Tích hợp toàn bộ Workshop (Phần 1–3, Testing, Demo, Cost, Clean-up) vào báo cáo bằng tiếng Anh và tiếng Việt.
+* Deploy website bằng GitHub Actions và biết rằng cần trỏ GitHub Pages tới nhánh `gh-pages` trong Settings của repo.
+* Quay video demo (tổng cộng 3 lần quay) và viết bản tóm tắt dự án.
+* Hoàn thành và nộp báo cáo thực tập.

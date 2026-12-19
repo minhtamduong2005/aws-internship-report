@@ -8,21 +8,22 @@ pre: " <b> 1.11. </b> "
 
 ### Mục tiêu tuần 11:
 
-* Hoàn thiện sơ đồ kiến trúc, dự toán chi phí và thiết kế bảo mật trong bản Proposal.
-* Khởi tạo hạ tầng AWS và triển khai hoàn chỉnh ứng dụng cho Workshop.
-* Kiểm thử chức năng, hiệu năng và khả năng xử lý lỗi của hệ thống.
+* Xây dựng giám sát (CloudWatch dashboard) và CI cho dự án nhóm.
+* Viết integration test, security test và failure test cho S3 Data Lifecycle Advisor.
+* Chuẩn bị quy trình dọn dẹp an toàn cho toàn bộ tài nguyên dự án.
 
 ### Các công việc cần triển khai trong tuần này:
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | ---- | --------- | ------------ | --------------- | -------------- |
-| 1 | - Hoàn thiện sơ đồ kiến trúc Proposal & dự toán chi phí trên AWS Pricing Calculator <br> - Khởi tạo IAM role, VPC/subnet và tài nguyên lưu trữ cho dự án | 07/12/2026 | 07/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Lập trình các thành phần backend (Lambda / ECS / Database) và kết nối API <br> - Cấu hình biến môi trường và thông tin nhạy cảm an toàn | 08/12/2026 | 08/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Triển khai giao diện frontend và kết nối với API backend <br> - Thiết lập CloudWatch logging và giám sát cho hệ thống | 09/12/2026 | 09/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Chạy kiểm thử toàn trình (end-to-end) và sửa lỗi phát sinh <br> - Chụp ảnh minh họa từng bước và sơ đồ kiến trúc để viết tài liệu Workshop | 10/12/2026 | 10/12/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Viết tài liệu hướng dẫn Workshop từng bước (Chuẩn bị, Triển khai, Kiểm thử, Dọn dẹp tài nguyên) <br> - Báo cáo tiến độ và nhận góp ý từ mentor | 11/12/2026 | 11/12/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | Xây dựng CloudWatch Dashboard `S3DataLifecycleAdvisor` (ObservabilityStack) và các custom metric cho các hàm Lambda | 07/12/2026 | 07/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
+| 2 | Viết `buildspec.yml` cho AWS CodeBuild: kiểm tra biên dịch, kiểm tra JSON, `pytest`, `cdk synth` | 08/12/2026 | 08/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
+| 3 | Viết integration test: dữ liệu fixture → Rule Engine → Bedrock (mock) → schema validator → báo cáo | 09/12/2026 | 09/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
+| 4 | Viết security test (prompt injection, các lệnh ghi bị cấm) và failure test (inventory cũ, Athena timeout, Bedrock bị throttle) | 10/12/2026 | 10/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
+| 5 | Viết script dọn dẹp `cleanup.py` (mặc định chạy thử) và kiểm thử | 11/12/2026 | 11/12/2026 | Dự án nhóm (S3 Data Lifecycle Advisor) |
 
 ### Kết quả đạt được tuần 11:
 
-* Triển khai hoàn chỉnh dự án thực tập trên môi trường AWS.
-* Kiểm thử thành công các luồng chức năng, bảo mật và giám sát trên CloudWatch.
-* Hoàn thành tài liệu hướng dẫn Workshop chi tiết từng bước kèm phần dọn dẹp tài nguyên.
+* Hoàn thành CloudWatch dashboard cùng custom metric để theo dõi lượt quét, inventory cũ và các đề xuất.
+* Thiết lập định nghĩa CI (`buildspec.yml`) tự động kiểm tra code, schema và template CDK.
+* Viết các bộ test tích hợp, bảo mật và xử lý lỗi, bao gồm prompt injection, dữ liệu cũ và lỗi dịch vụ.
+* Tạo script dọn dẹp ưu tiên chạy thử (dry-run), xoá được tài nguyên dự án kể cả object có version.
