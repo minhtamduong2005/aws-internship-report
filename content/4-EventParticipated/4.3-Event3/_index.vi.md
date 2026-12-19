@@ -29,7 +29,7 @@ pre: " <b> 4.3. </b> "
 
 ### 3. Diễn giả
 
-* **Arunag (Anu)** – CEO, DurrowJones *(Session 1–3)*
+* **Anurag (Anu)** – CEO, DurrowJones *(Session 1–3)*
 * **Nguyễn Hoài Nhân** – AI Engineering Lead, DurrowJones *(Session 4–5)*
 
 ---

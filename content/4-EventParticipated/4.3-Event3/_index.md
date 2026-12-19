@@ -29,7 +29,7 @@ pre: " <b> 4.3. </b> "
 
 ### 3. Speakers
 
-* **Arunag (Anu)** – CEO, DurrowJones *(Sessions 1–3)*
+* **Anurag (Anu)** – CEO, DurrowJones *(Sessions 1–3)*
 * **Nguyen Hoai Nhan** – AI Engineering Lead, DurrowJones *(Sessions 4–5)*
 
 ---
